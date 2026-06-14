@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@import "@fontsource/playfair-display/400.css";
+@import "@fontsource/playfair-display/700.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+
+:root {
+  --cream: #F5F0E8;
+  --dark: #1A1A1A;
+  --green: #1A4335;
+  --greenlight: #2D5A4C;
+  --graytext: #6B6B6B;
+  --cardbg: #FDFAF5;
+  --border: #E0D9CF;
+  --fontplayfair: 'Playfair Display', Georgia, serif;
+  --fontinter: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--dark);
+  font-family: var(--fontinter);
+  -webkit-font-smoothing: antialiased;
+}
